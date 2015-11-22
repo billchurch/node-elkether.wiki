@@ -64,6 +64,7 @@ Now, the Ethernet Module Test (XK) This is send by the alarm panel over serial e
 
 Okay, so that's a big code, how do we... Decode? Well it's a bit out of scope at the time but we may want to keep track of some of these. This being one of them. See the Protocol guide for more details but essentially the first 23 bits are the trouble (true/false) the 23rd one being Ethernet Trouble (0=fine, 1=oh noes!)
 
+![Ethernet Trouble](http://billchurch.github.io/images/ethertrouble.jpg)
 
 Responding to this event (06xk0057) and yes the xk must be lower case, clears the trouble 
 > 06xk0057\r

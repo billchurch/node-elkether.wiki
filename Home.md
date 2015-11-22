@@ -16,7 +16,7 @@ My first test is just to see if I can emulate the "insecure port" tcp/2101 using
 
 Hey, how about that! That was easy.
 
-A note about the message above ([from the ELK ASCII Protocol RS-232 Interface Specification](http://www.getacoder.com/data/projects/118354/ELK-M1_RS232_PROTOCOL.pdf)) the data packets are pretty easy to decode. Each packet is on a single line (CR-LF) and contains the packet length (in hex), Message Type and Sub Message Type (ASCII a-z and A-Z, 1 each), the data which can vary and finally is terminated by "00" and a checksum. See the specification for more detail.
+A note about the message above ([from the ELK ASCII Protocol RS-232 Interface Specification](http://www.elkproducts.com/_literature_63632/M1_RS232_ASCII_Protocol)) the data packets are pretty easy to decode. Each packet is on a single line (CR-LF) and contains the packet length (in hex), Message Type and Sub Message Type (ASCII a-z and A-Z, 1 each), the data which can vary and finally is terminated by "00" and a checksum. See the specification for more detail.
 
 Let's break that first one apart
 

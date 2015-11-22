@@ -74,5 +74,31 @@ Responding to this event (06xk0057) and yes the xk must be lower case, clears th
 
 You'll never be so happy to see 0's in your life...
 
-This is something we'll need to take care of regularly to emulate a M1EXP. Something else is enrollment...
+This is something we'll need to take care of regularly to emulate a M1EXP.
 
+## But wait, you didn't do anything with Indigo to prove it's working.
+Oh, you're right... My bad... Here's arming the alarm:
+
+> \> 2015/11/22 13:42:01.833672  length=17 from=34 to=50
+
+> 0Da1100????0037
+ 
+> < 2015/11/22 13:42:01.846614  length=27 from=314 to=340
+
+> 17IC00000000000000101007A\r
+
+> < 2015/11/22 13:42:01.861336  length=64 from=341 to=404
+
+> 1EAS000000001111111100000000000E\r
+
+> 1EAS10000000411111110000000000< 2015/11/22 13:42:01.863328  length=4 from=405 to=4080A\r
+
+> < 2015/11/22 13:42:02.046635  length=19 from=409 to=427
+
+> 0FEE10060060100E2\r
+
+> < 2015/11/22 13:42:02.779781  length=34 from=428 to=461
+
+> 1EAS1000000031111111000000003BF6\r
+
+And it totally works...

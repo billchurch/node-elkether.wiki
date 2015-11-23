@@ -3,8 +3,43 @@
 I'm going to treat this as a project blog/log for the time being.
 
 # To Do
+* Document Ports and uses (in progress)
 
-## socat experiment
+* Enrollment Procedure (does this matter?)
+
+* Identify messages the M1EXP should pay attention to and alert on
+
+* create a node.js script to bridge serial to tcp/2101 (simple)
+
+* create a node.js script to bridge serial to tcp/2101 (harder?)
+
+** Need to identify what TLS ciphers the M1EXP supports (openssl s_client or (nmap w/ ssl-enum-ciphers.nse)
+
+** user authentication (need database /storage for username and password in a secure manner)
+
+* binary mode? what happens when ElkRP2 phones in, anything we're missing?
+
+* email notifications
+
+** need database / storage for e-mail addresses
+
+* Support the "FIND" command on udp/2362
+
+* audio system support
+
+** stretch goal, I don't have anything that supports this
+
+* central station
+
+** stretch goal, I utilize a different monitoring service
+
+** this may never be supported
+
+# Done
+* socat experiment
+
+# Log
+## socat experiment 20151122
 
 My first test is just to see if I can emulate the "insecure port" tcp/2101 using just socat and point my test client (Indigo) there... Here goes...
 
@@ -103,3 +138,25 @@ Oh, you're right... My bad... Here's arming the alarm:
 > 1EAS1000000031111111000000003BF6\r
 
 And it totally works...
+
+## Document ports and protocols
+
+Port scan of the M1EXP responds with
+tcp/21, tcp/26, tcp/80, tcp/2101, tcp/2601, udp/2362
+
+* tcp/21 - FTP for file update
+
+* tcp/26 - Presumably also for file updates but who knows
+
+* tcp/80 - http no big deal
+
+* tcp/2101 - unsecure serial bridge
+
+* tcp/2601 - secure serial bridge, also supports user authentication
+
+* udp/2362 - device discovery
+
+** M1EXP Diag utility sends out a udp broadcast to udp/2362 with the content of "EXPID"
+
+** M1EXP responds with... Everything, it's pretty gross.
+

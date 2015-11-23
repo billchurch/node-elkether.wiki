@@ -3,7 +3,6 @@
 I'm going to treat this as a project blog/log for the time being.
 
 # To Do
-* Document Ports and uses (in progress)
 
 * Enrollment Procedure (does this matter?)
 
@@ -37,6 +36,8 @@ I'm going to treat this as a project blog/log for the time being.
 
 # Done
 * socat experiment
+
+* Document Ports and uses
 
 # Log
 ## socat experiment 20151122

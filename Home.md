@@ -39,6 +39,8 @@ I'm going to treat this as a project blog/log for the time being.
 
 * Document Ports and uses
 
+* Architecture Diagram
+
 # Log
 ## socat experiment 20151122
 
@@ -168,3 +170,6 @@ tcp/21, tcp/26, tcp/80, tcp/2101, tcp/2601, udp/2362
  * [Packet capture of the above process](https://github.com/billchurch/node-elkether/blob/master/samples/m1exp-utility-scan.pcapng?raw=true)
 
 * udp/12345 (apparently, see above)
+
+## Architecture Diagram
+![Architecture Diagram](https://raw.githubusercontent.com/billchurch/node-elkether/master/images/node-elkether-architecture.png)

@@ -13,27 +13,27 @@ I'm going to treat this as a project blog/log for the time being.
 
 * create a node.js script to bridge serial to tcp/2101 (harder?)
 
-** Need to identify what TLS ciphers the M1EXP supports (openssl s_client or (nmap w/ ssl-enum-ciphers.nse)
+ * Need to identify what TLS ciphers the M1EXP supports (openssl s_client or (nmap w/ ssl-enum-ciphers.nse)
 
-** user authentication (need database /storage for username and password in a secure manner)
+ * user authentication (need database /storage for username and password in a secure manner)
 
 * binary mode? what happens when ElkRP2 phones in, anything we're missing?
 
 * email notifications
 
-** need database / storage for e-mail addresses
+ * need database / storage for e-mail addresses
 
 * Support the "FIND" command on udp/2362
 
 * audio system support
 
-** stretch goal, I don't have anything that supports this
+ * stretch goal, I don't have anything that supports this
 
 * central station
 
-** stretch goal, I utilize a different monitoring service
+ * stretch goal, I utilize a different monitoring service
 
-** this may never be supported
+ * this may never be supported
 
 # Done
 * socat experiment
@@ -156,7 +156,14 @@ tcp/21, tcp/26, tcp/80, tcp/2101, tcp/2601, udp/2362
 
 * udp/2362 - device discovery
 
-** M1EXP Diag utility sends out a udp broadcast to udp/2362 with the content of "EXPID"
+ * M1EXP Diag utility sends out a udp broadcast to udp/2362 with the content of "EXPID"
 
-** M1EXP responds with... Everything, it's pretty gross.
+ * M1EXP responds with a broadcast response of something like "M1EXP.@C5......)elk-m1gold......"
 
+ * Diag then will list the responding units and once you select one it will then query the unit (udp/12345) with hex/aa:00:00:00:00
+
+ * M1EXP responds back with... Everthing, it's kind of gross... Network config (not that scary), user names (really?), SMTP information (yeah, really), central station information, (8 packets with, 1 with each configuration), dynamic DNS, ntp configuration, audio configuration, and finally boot loader and application versions
+
+* udp/12345 (apparently, see above)
+
+sample packet capture 

@@ -164,6 +164,6 @@ tcp/21, tcp/26, tcp/80, tcp/2101, tcp/2601, udp/2362
 
  * M1EXP responds back with... Everthing, it's kind of gross... Network config (not that scary), user names (really?), SMTP information (yeah, really), central station information, (8 packets with, 1 with each configuration), dynamic DNS, ntp configuration, audio configuration, and finally boot loader and application versions
 
-* udp/12345 (apparently, see above)
+ * [Packet capture of the above process](https://github.com/billchurch/node-elkether/blob/master/samples/m1exp-utility-scan.pcapng?raw=true)
 
-sample packet capture 
+* udp/12345 (apparently, see above)

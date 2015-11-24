@@ -163,7 +163,7 @@ tcp/21, tcp/26, tcp/80, tcp/2101, tcp/2601, udp/2362
 
  * M1EXP responds with a broadcast response of something like:
 
->M1EXP.@C5......)elk-m1gold......
+`M1EXP.@C5......)elk-m1gold......`
 
  * Diag then will list the responding units and once you select one it will then query the unit (udp/12345) with hex/aa:00:00:00:00
 

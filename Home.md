@@ -43,6 +43,8 @@ I'm going to treat this as a project blog/log for the time being.
 
 * prototype webSocket server/sample client
 
+* prototype tcp/2101 socket server and webSocket client
+
 # Log
 ## socat experiment 20151122
 
@@ -185,3 +187,8 @@ I've just prototyped a dirty web socket server that acts as a gateway between th
 Check it out under [samples](https://github.com/billchurch/node-elkether/tree/master/samples).
 
 ![webSocket client](https://raw.githubusercontent.com/billchurch/node-elkether/master/images/websocket-client.png)
+
+## tcp/2101 listener
+I just uploaded some changes in [samples](https://github.com/billchurch/node-elkether/tree/master/samples). Most notably I now have a working tcp/2101 (unsecure port) implementation working. It requires and must be pointed to the webSocket2serial.js to operate. I also updated webSocket2serial.js to handle the XK heartbeat request. After every tick a response from this script will tell the Elk M1 that the Ethernet module is running fine. This will clear the "Ethernet Trouble" message that the wife (and I) find displeasing. 
+
+So, from this point I feel like we have a pretty good structure and bite out of the problem. My code could probably use some more cleanup but for now it works. I'm going to start working on the Secure tcp/2601 and get ElkRP2 connecting and see what's up with that guy.

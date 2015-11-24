@@ -8,8 +8,6 @@ I'm going to treat this as a project blog/log for the time being.
 
 * Identify messages the M1EXP should pay attention to and alert on
 
-* create a node.js script to bridge serial to tcp/2101 (simple)
-
 * create a node.js script to bridge serial to tcp/2101 (harder?)
 
  * Need to identify what TLS ciphers the M1EXP supports (openssl s_client or (nmap w/ ssl-enum-ciphers.nse)
@@ -44,6 +42,8 @@ I'm going to treat this as a project blog/log for the time being.
 * prototype webSocket server/sample client
 
 * prototype tcp/2101 socket server and webSocket client
+
+* create a node.js script to bridge serial to tcp/2101 (simple) (handled by above)
 
 # Log
 ## socat experiment 20151122

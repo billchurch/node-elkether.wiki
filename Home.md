@@ -197,6 +197,6 @@ So, from this point I feel like we have a pretty good structure and bite out of 
 
 ## Checksums
 
-[@kevinohara80](https://github.com/kevinohara80/)has a pretty good module for talking to the Elk over the Ethernet Expander. I found he already worked out the checksum and message padding and saved me a few cycles. Created a test script with a sample message from my panel to make sure it computed properly [calc-checksum-test.js](https://github.com/billchurch/node-elkether/blob/master/samples/webSocket2serial.js).
+[@kevinohara80](https://github.com/kevinohara80/) has a pretty good module for talking to the Elk over the Ethernet Expander. I found he already worked out the checksum and message padding and saved me a few cycles. Created a test script with a sample message from my panel to make sure it computed properly [calc-checksum-test.js](https://github.com/billchurch/node-elkether/blob/master/samples/webSocket2serial.js).
 
 I'll start working on a library for these functions and use those. I may pull more from [@kevinohara80](https://github.com/kevinohara80/), he has some good stuff.

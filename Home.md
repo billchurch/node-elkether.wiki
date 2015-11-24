@@ -41,6 +41,8 @@ I'm going to treat this as a project blog/log for the time being.
 
 * Architecture Diagram
 
+* prototype webSocket server/sample client
+
 # Log
 ## socat experiment 20151122
 
@@ -175,3 +177,11 @@ tcp/21, tcp/26, tcp/80, tcp/2101, tcp/2601, udp/2362
 
 ## Architecture Diagram
 ![Architecture Diagram](https://raw.githubusercontent.com/billchurch/node-elkether/master/images/node-elkether-architecture.png)
+
+## Websocket Gateway and Client
+
+I've just prototyped a dirty web socket server that acts as a gateway between the serial port and the different clients that will connect. I also worked up (borrowed mostly) a webSocket HTML client that will aid in troubleshooting.
+
+Check it out under [samples](https://github.com/billchurch/node-elkether/tree/master/samples).
+
+![webSocket client](https://raw.githubusercontent.com/billchurch/node-elkether/master/images/websocket-client.png)

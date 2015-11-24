@@ -45,6 +45,8 @@ I'm going to treat this as a project blog/log for the time being.
 
 * create a node.js script to bridge serial to tcp/2101 (simple) (handled by above)
 
+* work out checksums and padding, sending valid messages and validating received messages 
+
 # Log
 ## socat experiment 20151122
 
@@ -192,3 +194,9 @@ Check it out under [samples](https://github.com/billchurch/node-elkether/tree/ma
 I just uploaded some changes in [samples](https://github.com/billchurch/node-elkether/tree/master/samples). Most notably I now have a working tcp/2101 (unsecure port) implementation working. It requires and must be pointed to the webSocket2serial.js to operate. I also updated webSocket2serial.js to handle the XK heartbeat request. After every tick a response from this script will tell the Elk M1 that the Ethernet module is running fine. This will clear the "Ethernet Trouble" message that the wife (and I) find displeasing. 
 
 So, from this point I feel like we have a pretty good structure and bite out of the problem. My code could probably use some more cleanup but for now it works. I'm going to start working on the Secure tcp/2601 and get ElkRP2 connecting and see what's up with that guy.
+
+## Checksums
+
+@kevinohara80 has a pretty good module for talking to the Elk over the Ethernet Expander. I found he already worked out the checksum and message padding and saved me a few cycles. Created a test script with a sample message from my panel to make sure it computed properly [calc-checksum-test.js](https://github.com/billchurch/node-elkether/blob/master/samples/webSocket2serial.js).
+
+I'll start working on a library for these functions and use those. I may pull more from @kevinohara80, he has some good stuff.
